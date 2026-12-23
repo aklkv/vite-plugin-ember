@@ -68,15 +68,15 @@
     "test": "node --test --test-reporter=spec test/*.test.js"
   },
   "dependencies": {
-    "@babel/core": "^8.1.7",
-    "@babel/plugin-transform-typescript": "^8.1.7",
+    "@babel/core": "^8.1.9",
+    "@babel/plugin-transform-typescript": "^8.1.8",
     "babel-plugin-ember-template-compilation": "^4.0.2",
     "content-tag": "^4.3.0",
     "decorator-transforms": "^2.4.0",
     "semver": "^7.8.6"
   },
   "devDependencies": {
-    "@babel/standalone": "^8.1.7",
+    "@babel/standalone": "^8.1.9",
     "@eslint/js": "^10.0.1",
     "@types/node": "^26.6.12",
     "@types/semver": "^7.8.0",
@@ -85,9 +85,9 @@
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
     "globals": "^17.15.0",
-    "prettier": "^3.10.2",
+    "prettier": "^3.10.3",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.75.0"
+    "typescript-eslint": "^8.76.0"
   },
   "peerDependencies": {
     "@babel/standalone": "^7.29.7",
